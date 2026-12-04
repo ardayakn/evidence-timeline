@@ -1,0 +1,6 @@
+{
+  "TITLE": "Kanıt Zaman Çizelgesi",
+  "DESCRIPTION": "Toplanan dosyaların manifestini inceleyip kaynak zamanlarını sıralayın.",
+  "INPUT_HELP": "manifest, collect.py çıktısındaki collected_utc ve artifacts alanlarını içerir.",
+  "LIMIT": "Dosya içeriği hash doğrulaması komut satırındaki verify.py ile yapılır."
+}

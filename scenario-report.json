@@ -1,0 +1,55 @@
+{
+  "before": {
+    "passed": true,
+    "manifest_sha256": "4b10d077ac29b0f171e43cb8fa2b724a3881e851c57bbcff9ec451b82b960b29",
+    "manifest_authenticated": false,
+    "findings": [],
+    "timeline": [
+      {
+        "time": "2026-12-03T12:09:15.679935+00:00",
+        "source_name": "auth.log",
+        "artifact": "0001.bin",
+        "event": "observed source modification timestamp",
+        "sha256": "9311dd2fbac5344fac1f77a034ff591611a9f0402664dc2ca4cd1fd958ff7011",
+        "bytes": 92
+      },
+      {
+        "time": "2026-12-03T12:09:15.680014+00:00",
+        "source_name": "export.csv",
+        "artifact": "0002.bin",
+        "event": "observed source modification timestamp",
+        "sha256": "13b0ae4056379325b8a834ae385747850c30f2a97f8951c394731bed56ff9a4a",
+        "bytes": 27
+      }
+    ]
+  },
+  "after": {
+    "passed": false,
+    "manifest_sha256": "4b10d077ac29b0f171e43cb8fa2b724a3881e851c57bbcff9ec451b82b960b29",
+    "manifest_authenticated": true,
+    "findings": [
+      {
+        "artifact": "0002.bin",
+        "rule": "integrity_mismatch"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-12-03T12:09:15.679935+00:00",
+        "source_name": "auth.log",
+        "artifact": "0001.bin",
+        "event": "observed source modification timestamp",
+        "sha256": "9311dd2fbac5344fac1f77a034ff591611a9f0402664dc2ca4cd1fd958ff7011",
+        "bytes": 92
+      },
+      {
+        "time": "2026-12-03T12:09:15.680014+00:00",
+        "source_name": "export.csv",
+        "artifact": "0002.bin",
+        "event": "observed source modification timestamp",
+        "sha256": "13b0ae4056379325b8a834ae385747850c30f2a97f8951c394731bed56ff9a4a",
+        "bytes": 27
+      }
+    ]
+  }
+}
